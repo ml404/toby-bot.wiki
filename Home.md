@@ -101,20 +101,4 @@ We welcome contributions to improve the bot! Here’s how to get started:
 - **Develop**: Features under active development.
 - **Feature branches**: For individual features or fixes.
 
-### **Changelog**
-
----
-
-#### Version History:
-  
----
-
-### **License**
-
----
-
-This bot is licensed under the [MIT License](https://opensource.org/licenses/MIT).
-
----
-
-This setup should help document your bot’s functionality, guide users through commands, and encourage contributions!
+[FAQ](FAQ)
