@@ -14,7 +14,7 @@
 1. **Invite the Bot**: [Link] to invite the bot to your server.
 2. **Clone the Repository**:
    ```bash
-   git clone https://github.com/username/repository.git
+   git clone https://github.com/ml404/toby-bot.git
    cd repository
    ```
 3. **Configuration**:
