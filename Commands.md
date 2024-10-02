@@ -1,1 +1,1 @@
-TODO
+{"timestamp":1727868328064,"status":404,"error":"Not Found","path":"//commands/wiki"}
