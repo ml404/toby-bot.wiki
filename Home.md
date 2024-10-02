@@ -6,14 +6,17 @@ Sure! Below are the detailed pages you can use for your GitHub wiki for the Disc
 
 ---
 
-#### Welcome to the [Bot Name] Wiki!
+#### Welcome to the Toby-Bot Wiki!
 
-**[Bot Name]** is a feature-rich Discord bot designed to enhance user interactions with intro songs and custom music features. Whether you're managing user-uploaded files, handling music URLs, or setting personalized intro songs, this bot is built to make the process simple and fun.
+**Toby-Bot** is a feature-rich Discord bot designed to enhance user interactions with intro songs and custom music features. Whether you're managing user-uploaded files, handling music URLs, or setting personalized intro songs, this bot is built to make the process simple and fun.
 
 ---
 
 ### Features:
-- **Intro Song Management**: Handle YouTube URLs, file uploads, and custom volume levels for user intro songs.
+- **Plays Music**: Comprehensive music player that allows for pausing, queuing, skipping, changing volume, displaying the currently playing song, looping the song and with the correct permissions having unskippable and unstoppable songs!
+- **Intro Songs**: Handle YouTube URLs, file uploads, and custom volume levels to play when you join a voice chat.
+- **DnD lookups**: Lookup spells, rules, conditions, and features using the DnD 
+- **Server moderation**: Use a variety of moderation tools for your server, including setting server config for who can interact with music commands, who can use the bot to post memes and other similar things
 - **Event Handling**: Uses an EventWaiter pattern to efficiently manage user inputs and responses.
 - **Custom Logging**: Integrated logging with contextual information (Guild, User) for improved debugging.
 - **Commands**: Intuitive command interface to manage your settings, intro songs, and more.
