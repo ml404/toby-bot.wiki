@@ -2,7 +2,7 @@
 
 | Command       | Description                                  | Example Usage                              |
 | ------------- | -------------------------------------------- | ------------------------------------------ |
-| `setintro`    | Sets a user's intro song (URL/file + volume) | `/setintro [YouTube URL] [volume (0-100)]` |
+| `setintro`    | Sets a user's intro song (URL/file + volume) | `/setintro [URL/file] [volume (0-100)]` |
 | `editintro`   | Edit the volume of an intro song             | `/editintro`                               |
 
 #### **Command: `setintro`**
