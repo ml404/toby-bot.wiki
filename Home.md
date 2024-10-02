@@ -22,41 +22,6 @@ Sure! Below are the detailed pages you can use for your GitHub wiki for the Disc
 
 ---
 
-### **Commands**
-
----
-
-#### Command List:
-
-| Command       | Description                                  | Example Usage                              |
-| ------------- | -------------------------------------------- | ------------------------------------------ |
-| `setintro`    | Sets a user's intro song (URL/file + volume) | `/setintro [YouTube URL] [volume (0-100)]` |
-| `viewintro`   | Shows your current intro song                | `/viewintro`                               |
-| `deleteintro` | Removes your current intro song              | `/deleteintro`                             |
-
-#### **Command: `setintro`**
-
-Sets an intro song for a user.
-
-**Usage**:  
-```bash
-/setintro [YouTube URL] [volume (optional)]
-```
-
-- **URL**: The YouTube link or upload an audio file.
-- **Volume**: Volume level for the intro (0-100). Defaults to 90 if not provided.
-
-#### **Command: `viewintro`**
-
-View your currently set intro song.
-
-**Usage**:  
-```bash
-/viewintro
-```
-
----
-
 ### **Features**
 
 ---
@@ -135,20 +100,6 @@ We welcome contributions to improve the bot! Here’s how to get started:
 - **Main**: Production-ready code.
 - **Develop**: Features under active development.
 - **Feature branches**: For individual features or fixes.
-
----
-
-### **FAQ**
-
----
-
-**Q**: How do I change the intro song?  
-**A**: Use the `/setintro [YouTube URL] [volume]` command.
-
-**Q**: What if I forget to set a volume?  
-**A**: The bot will default to 90% volume if none is specified.
-
----
 
 ### **Changelog**
 
