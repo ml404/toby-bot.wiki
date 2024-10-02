@@ -3,8 +3,7 @@
 | Command       | Description                                  | Example Usage                              |
 | ------------- | -------------------------------------------- | ------------------------------------------ |
 | `setintro`    | Sets a user's intro song (URL/file + volume) | `/setintro [YouTube URL] [volume (0-100)]` |
-| `viewintro`   | Shows your current intro song                | `/viewintro`                               |
-| `deleteintro` | Removes your current intro song              | `/deleteintro`                             |
+| `editintro`   | Edit the volume of an intro song             | `/editintro`                               |
 
 #### **Command: `setintro`**
 
@@ -12,17 +11,17 @@ Sets an intro song for a user.
 
 **Usage**:  
 ```bash
-/setintro [YouTube URL] [volume (optional)]
+/setintro [YouTube URL/MP3 Attachment] [volume (optional)]
 ```
 
 - **URL**: The YouTube link or upload an audio file.
 - **Volume**: Volume level for the intro (0-100). Defaults to 90 if not provided.
 
-#### **Command: `viewintro`**
+#### **Command: `editintro`**
 
-View your currently set intro song.
+Edit any of your currently set intro songs. Will prompt you with a dropdown menu and then ask you to reply with a new volume once an intro has been selected
 
 **Usage**:  
 ```bash
-/viewintro
+/editintro
 ```
