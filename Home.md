@@ -1,5 +1,3 @@
-Sure! Below are the detailed pages you can use for your GitHub wiki for the Discord bot.
-
 ---
 
 ### **Home**
