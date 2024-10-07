@@ -3,7 +3,7 @@
 - **Kotlin**
 - **JDA 5.x.x**
 - **PostgreSQL**
-  
+
 #### Installation:
 1. **Invite the Bot**: [Link] to invite the bot to your server.
 2. **Clone the Repository**:

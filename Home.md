@@ -13,7 +13,7 @@
 ### Features:
 - **Plays Music**: Comprehensive music player that allows for pausing, queuing, skipping, changing volume, displaying the currently playing song, looping the song and with the correct permissions having unskippable and unstoppable songs!
 - **Intro Songs**: Handle YouTube URLs, file uploads, and custom volume levels to play when you join a voice chat.
-- **DnD lookups**: Lookup spells, rules, conditions, and features using the DnD 
+- **DnD lookups**: Lookup spells, rules, conditions, and features using the DnD
 - **Server moderation**: Use a variety of moderation tools for your server, including setting server config for who can interact with music commands, who can use the bot to post memes and other similar things
 - **Event Handling**: Uses an EventWaiter pattern to efficiently manage user inputs and responses.
 - **Custom Logging**: Integrated logging with contextual information (Guild, User) for improved debugging.
